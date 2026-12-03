@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/pythia-stats",
   "version": "11.0.2",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Pythia - stats.",
   "keywords": [
     "Pythia"
@@ -20,9 +23,6 @@
     "@myrmidon/ngx-tools": "^3.0.2",
     "@myrmidon/pythia-api": "^11.0.0",
     "@myrmidon/pythia-core": "^11.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }

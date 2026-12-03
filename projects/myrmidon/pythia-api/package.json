@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/pythia-api",
   "version": "11.0.0",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Pythia - API services.",
   "keywords": [
     "Pythia"
@@ -17,9 +20,6 @@
     "@angular/common": "^22.2.1",
     "@angular/core": "^22.2.1",
     "@myrmidon/pythia-core": "^11.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }

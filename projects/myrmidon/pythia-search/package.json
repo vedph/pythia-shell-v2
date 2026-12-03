@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/pythia-search",
   "version": "11.0.4",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Pythia - search.",
   "keywords": [
     "Pythia"
@@ -23,9 +26,6 @@
     "@myrmidon/pythia-document-reader": "^11.0.0",
     "@myrmidon/pythia-ui": "^11.0.0",
     "@myrmidon/pythia-query-builder": "^11.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }

@@ -2,6 +2,7 @@
 
 ## unpublished
 
+- 2026-12-03: updated Angular and packages.
 - 2026-10-24: fixes to reset password page.
 - 2026-10-19:
   - migrated to M3 styles adding dark/light themes.

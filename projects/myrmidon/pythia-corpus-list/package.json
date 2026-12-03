@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/pythia-corpus-list",
   "version": "11.0.4",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Pythia - corpus list.",
   "keywords": [
     "Pythia"
@@ -25,9 +28,6 @@
     "@myrmidon/pythia-core": "^11.0.0",
     "@myrmidon/pythia-api": "^11.0.0",
     "@myrmidon/pythia-ui": "^11.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }

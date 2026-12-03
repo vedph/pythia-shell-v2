@@ -89,20 +89,21 @@
     "@myrmidon/pythia-api": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-api",
-      "sourceRoot": "projects/myrmidon/pythia-api/src",
+      "sourceRoot": "projects/myrmidon/pythia-api",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-api/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-api/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-api"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-api/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-api/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -122,20 +123,21 @@
     "@myrmidon/pythia-core": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-core",
-      "sourceRoot": "projects/myrmidon/pythia-core/src",
+      "sourceRoot": "projects/myrmidon/pythia-core",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-core/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-core/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-core"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-core/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-core/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -145,20 +147,21 @@
     "@myrmidon/pythia-corpus-list": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-corpus-list",
-      "sourceRoot": "projects/myrmidon/pythia-corpus-list/src",
+      "sourceRoot": "projects/myrmidon/pythia-corpus-list",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-corpus-list/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-corpus-list/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-corpus-list"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-corpus-list/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-corpus-list/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -178,20 +181,21 @@
     "@myrmidon/pythia-document-list": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-document-list",
-      "sourceRoot": "projects/myrmidon/pythia-document-list/src",
+      "sourceRoot": "projects/myrmidon/pythia-document-list",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-document-list/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-document-list/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-document-list"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-document-list/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-document-list/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -211,20 +215,21 @@
     "@myrmidon/pythia-document-reader": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-document-reader",
-      "sourceRoot": "projects/myrmidon/pythia-document-reader/src",
+      "sourceRoot": "projects/myrmidon/pythia-document-reader",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-document-reader/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-document-reader/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-document-reader"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-document-reader/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-document-reader/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -244,20 +249,21 @@
     "@myrmidon/pythia-query-builder": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-query-builder",
-      "sourceRoot": "projects/myrmidon/pythia-query-builder/src",
+      "sourceRoot": "projects/myrmidon/pythia-query-builder",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-query-builder/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-query-builder/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-query-builder"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-query-builder/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-query-builder/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -277,20 +283,21 @@
     "@myrmidon/pythia-search": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-search",
-      "sourceRoot": "projects/myrmidon/pythia-search/src",
+      "sourceRoot": "projects/myrmidon/pythia-search",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-search/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-search/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-search"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-search/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-search/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -310,20 +317,21 @@
     "@myrmidon/pythia-stats": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-stats",
-      "sourceRoot": "projects/myrmidon/pythia-stats/src",
+      "sourceRoot": "projects/myrmidon/pythia-stats",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-stats/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-stats/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-stats"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-stats/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-stats/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -343,20 +351,21 @@
     "@myrmidon/pythia-ui": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-ui",
-      "sourceRoot": "projects/myrmidon/pythia-ui/src",
+      "sourceRoot": "projects/myrmidon/pythia-ui",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-ui/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-ui/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-ui"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-ui/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-ui/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -376,20 +385,21 @@
     "@myrmidon/pythia-word-index": {
       "projectType": "library",
       "root": "projects/myrmidon/pythia-word-index",
-      "sourceRoot": "projects/myrmidon/pythia-word-index/src",
+      "sourceRoot": "projects/myrmidon/pythia-word-index",
       "prefix": "pythia",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/pythia-word-index/ng-package.json"
+            "tsConfig": "projects/myrmidon/pythia-word-index/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/pythia-word-index"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/pythia-word-index/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/pythia-word-index/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"

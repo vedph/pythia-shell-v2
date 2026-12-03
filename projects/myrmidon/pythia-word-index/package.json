@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/pythia-word-index",
   "version": "11.0.2",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Pythia - word and lemmata index.",
   "keywords": [
     "Pythia"
@@ -21,9 +24,6 @@
     "@myrmidon/paged-data-browsers": "^6.0.1",
     "@myrmidon/pythia-api": "^11.0.0",
     "@myrmidon/pythia-core": "^11.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }

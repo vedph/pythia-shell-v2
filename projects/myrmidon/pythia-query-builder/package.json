@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/pythia-query-builder",
   "version": "11.0.2",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Pythia - query builder.",
   "keywords": [
     "Pythia"
@@ -23,9 +26,6 @@
     "@myrmidon/pythia-core": "^11.0.0",
     "@myrmidon/pythia-document-reader": "^11.0.0",
     "@myrmidon/pythia-ui": "^11.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }

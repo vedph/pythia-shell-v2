@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/pythia-document-list",
   "version": "11.0.2",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Pythia - document list.",
   "keywords": [
     "Pythia"
@@ -24,9 +27,6 @@
     "@myrmidon/pythia-api": "^11.0.0",
     "@myrmidon/pythia-core": "^11.0.0",
     "@myrmidon/pythia-ui": "^11.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }
